@@ -24,16 +24,6 @@ namespace MENSCH.Models
             Arbeitsort = arbeitsort;
             Status = status;
         }
-
-        // Methode zur Ausgabe der Personendaten
-        public void PrintInfo()
-        {
-            Console.WriteLine($"Name: {Vorname} {Name}");
-            Console.WriteLine($"Wohnsitz: {Wohnsitz}");
-            Console.WriteLine($"Arbeitsort: {Arbeitsort}");
-            Console.WriteLine($"Status: {Status}");
-            Console.WriteLine();
-        }
     }
 
     // Abgeleitete Klassen (die Klasse Dozent vererbt von der Klasse Person)
