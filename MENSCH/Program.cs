@@ -1,4 +1,14 @@
-﻿using System;
+﻿using MENSCH.Controllers;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Controller.Start();
+    }
+}
+
+/* using System;
 using MENSCH.Models;
 
 namespace MENSCH
@@ -17,6 +27,15 @@ namespace MENSCH
 
             herrWeise.PrintInfo();
             Console.WriteLine($"Fachgebiet: {herrWeise.Fachgebiet}\n");
+
+            // View
+            // Controller.start
+            // show ausgabe
+            // view.show()
+
+
+
         }
     }
 }
+*/
