@@ -16,13 +16,13 @@ namespace MENSCH.Models
         public string Status {get; set;}
 
         // Konstruktor für Basisclass Personen:
-        public Person(string vorname, string name, string wohnsitz, string arbeitsort, string stat)
+        public Person(string vorname, string name, string wohnsitz, string arbeitsort, string status)
         {
             Vorname = vorname;
             Name = name;
             Wohnsitz = wohnsitz;
             Arbeitsort = arbeitsort;
-            Status = stat;
+            Status = status;
 
         }
     }
